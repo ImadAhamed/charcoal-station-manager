@@ -1,0 +1,7 @@
+id,name,created_at,is_active
+ETY-00001,Supplies,2025-01-01T00:00:00.000Z,true
+ETY-00002,Transportation,2025-01-01T00:00:00.000Z,true
+ETY-00003,Rent,2025-01-01T00:00:00.000Z,true
+ETY-00004,Utilities,2025-01-01T00:00:00.000Z,true
+ETY-00005,Wages,2025-01-01T00:00:00.000Z,true
+ETY-00006,Maintenance,2025-01-01T00:00:00.000Z,true

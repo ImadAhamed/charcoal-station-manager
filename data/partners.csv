@@ -1,0 +1,3 @@
+id,name,percentage,created_at,is_active
+PTR-00001,John Smith,60.00,2025-01-01T00:00:00.000Z,true
+PTR-00002,Jane Doe,40.00,2025-01-01T00:00:00.000Z,true
